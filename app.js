@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Place your authorized soundtrack at assets/christmas.mp3.
-const DEFAULT_SOUNDTRACK = 'assets/christmas.MP3';
+const DEFAULT_SOUNDTRACK = './assets/christmas.mp3';
 const chapters=[
 {icon:'🎄',name:'The Christmas plan',scenes:[
 {img:'plan',title:'The Santa application',narration:'It was Christmas Eve. Chathan found a Santa costume and immediately appointed himself Chief Christmas Officer. Pretham was not convinced.',who:'Chathan',line:'“Pretham, innu njan Santa Claus aanu!”'},
